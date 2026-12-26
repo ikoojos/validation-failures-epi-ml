@@ -1,0 +1,211 @@
+Key,Eval ID,Commit,Mode,Final code,Evidence file
+EV01|3ea1a3a,EV01,3ea1a3a,FM1,A,scripts/run_rolling_forecast.py; src/pipeline.py
+EV01|3ea1a3a,EV01,3ea1a3a,FM2,P,AME/Cleaned_RESP.csv; AME/Cleaned_COVID.csv; scripts/run_rolling_forecast.py
+EV01|3ea1a3a,EV01,3ea1a3a,FM3,NA,AME/*.csv
+EV01|3ea1a3a,EV01,3ea1a3a,FM4,NA,AME/*.csv; src/data/preprocessor.py
+EV01|3ea1a3a,EV01,3ea1a3a,CL-01,P,src/pipeline.py; AME/Cleaned_RESP.csv; AME/Cleaned_Flu_RSV_Combined.csv; scripts/two_stage_model.py
+EV01|3ea1a3a,EV01,3ea1a3a,CL-02,A,scripts/run_rolling_forecast.py; src/pipeline.py
+EV01|3ea1a3a,EV01,3ea1a3a,CL-03,P,README.md; scripts/run_rolling_forecast.py; scripts/two_stage_model.py; src/pipeline.py
+EV01|3ea1a3a,EV01,3ea1a3a,CL-04,A,scripts/run_rolling_forecast.py
+EV01|3ea1a3a,EV01,3ea1a3a,CL-05,P,"src/data/preprocessor.py; src/pipeline.py; AME/flu_Trends.csv, COVID_19_Trends.csv, fever_Trends.csv, loss_of_smell_Trends.csv"
+EV01|3ea1a3a,EV01,3ea1a3a,CL-06,U,scripts/run_rolling_forecast.py
+EV01|3ea1a3a,EV01,3ea1a3a,CL-07,P,src/pipeline.py; src/data/preprocessor.py
+EV01|3ea1a3a,EV01,3ea1a3a,CL-09,P,scripts/run_rolling_forecast.py; scripts/evaluate_results.py
+EV01|3ea1a3a,EV01,3ea1a3a,CL-10,NA,
+EV01|3ea1a3a,EV01,3ea1a3a,CL-11,A,src/pipeline.py; scripts/two_stage_model.py
+EV02|7df7554,EV02,7df7554,FM1,U,dl/config.py; dl_time/config.py; dl*/dataloader.py
+EV02|7df7554,EV02,7df7554,FM2,U,dl_time/config.py; dl_time/dataloader.py; dl_time/post_aly.py
+EV02|7df7554,EV02,7df7554,FM3,NA,
+EV02|7df7554,EV02,7df7554,FM4,U,dl*/dataloader.py
+EV02|7df7554,EV02,7df7554,CL-01,NA,
+EV02|7df7554,EV02,7df7554,CL-02,A,dl_time/post_aly.py
+EV02|7df7554,EV02,7df7554,CL-03,A,dl*/post_aly.py; README.md
+EV02|7df7554,EV02,7df7554,CL-04,A,dl_time/post_aly.py
+EV02|7df7554,EV02,7df7554,CL-05,P,dl_time/dataloader.py; dl_time/models/hivforecast.py; dl_time/post_aly.py
+EV02|7df7554,EV02,7df7554,CL-06,NA,
+EV02|7df7554,EV02,7df7554,CL-07,U,dl*/dataloader.py
+EV02|7df7554,EV02,7df7554,CL-09,A,dl_time/train.py; dl_time/utils.py
+EV02|7df7554,EV02,7df7554,CL-10,NA,
+EV02|7df7554,EV02,7df7554,CL-11,U,dl*/dataloader.py
+EV03|2d169df,EV03,2d169df,FM1,A,evaluation/backtester.py; evaluation/run_benchmark_v2.py; models/mist_transformer.py
+EV03|2d169df,EV03,2d169df,FM2,P,ingestion/nhsn.py; features/versioned_store.py; evaluation/run_benchmark_v2.py
+EV03|2d169df,EV03,2d169df,FM3,NA,evaluation/run_benchmark_v2.py
+EV03|2d169df,EV03,2d169df,FM4,P,ingestion/nhsn.py; README.md; data/processed/flusight_clean.csv
+EV03|2d169df,EV03,2d169df,CL-01,P,models/mist_transformer.py; data/processed/flusight_clean.csv; results/season_records.csv
+EV03|2d169df,EV03,2d169df,CL-02,P,README.md; docs/neurips_gap_analysis.md
+EV03|2d169df,EV03,2d169df,CL-03,A,evaluation/run_benchmark_v2.py
+EV03|2d169df,EV03,2d169df,CL-04,A,evaluation/backtester.py
+EV03|2d169df,EV03,2d169df,CL-05,A,models/mist_transformer.py; features/analogue.py; models/online_conformal.py
+EV03|2d169df,EV03,2d169df,CL-06,P,ingestion/nhsn.py; models/mist_transformer.py; evaluation/run_benchmark_v2.py
+EV03|2d169df,EV03,2d169df,CL-07,A,models/mist_transformer.py; models/mist_v2.py
+EV03|2d169df,EV03,2d169df,CL-09,P,docs/neurips_gap_analysis.md; CHANGES.md; README.md
+EV03|2d169df,EV03,2d169df,CL-10,NA,evaluation/visualizer.py
+EV03|2d169df,EV03,2d169df,CL-11,A,models/mist_transformer.py
+EV04|841f4e7,EV04,841f4e7,FM1,A,main.py; algorithm/dataset.py
+EV04|841f4e7,EV04,841f4e7,FM2,P,data/dataset/COVID-US/cases.npy; data/dataset/COVID-JP/cases.npy; data/dataset/influenza-US/cases.npy
+EV04|841f4e7,EV04,841f4e7,FM3,NA,main.py
+EV04|841f4e7,EV04,841f4e7,FM4,NA,data/dataset/*
+EV04|841f4e7,EV04,841f4e7,CL-01,A,algorithm/dataset.py
+EV04|841f4e7,EV04,841f4e7,CL-02,P,main.py; inference.py; data/dataset/influenza-US/cases.npy
+EV04|841f4e7,EV04,841f4e7,CL-03,A,main.py; inference.py
+EV04|841f4e7,EV04,841f4e7,CL-04,P,utils/eval.py; main.py
+EV04|841f4e7,EV04,841f4e7,CL-05,A,main.py; algorithm/dataset.py
+EV04|841f4e7,EV04,841f4e7,CL-06,P,prep_mechanistic_prior.py; inference.py
+EV04|841f4e7,EV04,841f4e7,CL-07,P,inference.py; prep_mechanistic_prior.py
+EV04|841f4e7,EV04,841f4e7,CL-09,P,main.py
+EV04|841f4e7,EV04,841f4e7,CL-10,NA,
+EV04|841f4e7,EV04,841f4e7,CL-11,A,algorithm/dataset.py
+EV05|e04fd0a,EV05,e04fd0a,FM1,A,model/Utils.py; model/Main.py
+EV05|e04fd0a,EV05,e04fd0a,FM2,U,data/jp20200401_20210921.npy; model/Utils.py
+EV05|e04fd0a,EV05,e04fd0a,FM3,NA,model/Utils.py
+EV05|e04fd0a,EV05,e04fd0a,FM4,NA,data/jp20200401_20210921.npy
+EV05|e04fd0a,EV05,e04fd0a,CL-01,A,model/Utils.py
+EV05|e04fd0a,EV05,e04fd0a,CL-02,P,model/Utils.py; model/Main.py
+EV05|e04fd0a,EV05,e04fd0a,CL-03,A,model/Main.py
+EV05|e04fd0a,EV05,e04fd0a,CL-04,A,model/Main.py
+EV05|e04fd0a,EV05,e04fd0a,CL-05,A,model/Utils.py; model/STOEP.py
+EV05|e04fd0a,EV05,e04fd0a,CL-06,A,model/Utils.py
+EV05|e04fd0a,EV05,e04fd0a,CL-07,A,model/Utils.py
+EV05|e04fd0a,EV05,e04fd0a,CL-09,A,model/Main.py
+EV05|e04fd0a,EV05,e04fd0a,CL-10,NA,
+EV05|e04fd0a,EV05,e04fd0a,CL-11,A,model/Utils.py
+EV06|cd292de,EV06,cd292de,FM1,P,Approach 3 (Neural-SEIR-PINN)/train_evaluate.py; neural_seir_pinn.py
+EV06|cd292de,EV06,cd292de,FM2,P,Approach 3 (Neural-SEIR-PINN)/preprocess_multimodal.py
+EV06|cd292de,EV06,cd292de,FM3,NA,
+EV06|cd292de,EV06,cd292de,FM4,U,Approach 3 (Neural-SEIR-PINN)/preprocess_multimodal.py
+EV06|cd292de,EV06,cd292de,CL-01,A,Approach 3 (Neural-SEIR-PINN)/neural_seir_pinn.py
+EV06|cd292de,EV06,cd292de,CL-02,A,Approach 3 (Neural-SEIR-PINN)/train_evaluate.py
+EV06|cd292de,EV06,cd292de,CL-03,P,README.md; Approach 3 (Neural-SEIR-PINN)/train_evaluate.py
+EV06|cd292de,EV06,cd292de,CL-04,A,Approach 3 (Neural-SEIR-PINN)/train_evaluate.py
+EV06|cd292de,EV06,cd292de,CL-05,A,Approach 3 (Neural-SEIR-PINN)/neural_seir_pinn.py
+EV06|cd292de,EV06,cd292de,CL-06,A,Approach 3 (Neural-SEIR-PINN)/neural_seir_pinn.py
+EV06|cd292de,EV06,cd292de,CL-07,P,Approach 3 (Neural-SEIR-PINN)/neural_seir_pinn.py; train_evaluate.py
+EV06|cd292de,EV06,cd292de,CL-09,P,Approach 3 (Neural-SEIR-PINN)/train_evaluate.py
+EV06|cd292de,EV06,cd292de,CL-10,NA,
+EV06|cd292de,EV06,cd292de,CL-11,A,Approach 3 (Neural-SEIR-PINN)/train_evaluate.py
+EV07|c19467c,EV07,c19467c,FM1,A,model/LSTM.py
+EV07|c19467c,EV07,c19467c,FM2,U,model/LSTM.py
+EV07|c19467c,EV07,c19467c,FM3,NA,model/LSTM.py
+EV07|c19467c,EV07,c19467c,FM4,NA,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-01,A,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-02,P,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-03,A,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-04,A,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-05,A,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-06,A,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-07,A,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-09,A,model/LSTM.py
+EV07|c19467c,EV07,c19467c,CL-10,NA,
+EV07|c19467c,EV07,c19467c,CL-11,A,model/LSTM.py
+EV08|5746a76,EV08,5746a76,FM1,A,src/train.py; src/evaluate.py
+EV08|5746a76,EV08,5746a76,FM2,P,src/data/download_data.py; src/data/preprocess.py
+EV08|5746a76,EV08,5746a76,FM3,NA,src/train.py
+EV08|5746a76,EV08,5746a76,FM4,P,src/data/preprocess.py; src/train.py
+EV08|5746a76,EV08,5746a76,CL-01,A,src/train.py
+EV08|5746a76,EV08,5746a76,CL-02,P,src/evaluate.py
+EV08|5746a76,EV08,5746a76,CL-03,A,src/evaluate.py
+EV08|5746a76,EV08,5746a76,CL-04,P,src/data/preprocess.py
+EV08|5746a76,EV08,5746a76,CL-05,P,src/data/preprocess.py; src/evaluate.py
+EV08|5746a76,EV08,5746a76,CL-06,A,src/evaluate.py
+EV08|5746a76,EV08,5746a76,CL-07,P,src/data/preprocess.py
+EV08|5746a76,EV08,5746a76,CL-09,P,src/train.py; src/evaluate.py
+EV08|5746a76,EV08,5746a76,CL-10,NA,src/evaluate.py
+EV08|5746a76,EV08,5746a76,CL-11,P,src/train.py; src/data/preprocess.py; src/config.py
+EV09|d1dafb7,EV09,d1dafb7,FM1,P,main.py
+EV09|d1dafb7,EV09,d1dafb7,FM2,P,main.py
+EV09|d1dafb7,EV09,d1dafb7,FM3,NA,
+EV09|d1dafb7,EV09,d1dafb7,FM4,NA,main.py
+EV09|d1dafb7,EV09,d1dafb7,CL-01,P,main.py
+EV09|d1dafb7,EV09,d1dafb7,CL-02,A,main.py
+EV09|d1dafb7,EV09,d1dafb7,CL-03,A,main.py
+EV09|d1dafb7,EV09,d1dafb7,CL-04,A,main.py
+EV09|d1dafb7,EV09,d1dafb7,CL-05,P,main.py; README.md
+EV09|d1dafb7,EV09,d1dafb7,CL-06,NA,
+EV09|d1dafb7,EV09,d1dafb7,CL-07,P,main.py
+EV09|d1dafb7,EV09,d1dafb7,CL-09,P,main.py; Risk Dengue Epidemic Forecasting.pdf
+EV09|d1dafb7,EV09,d1dafb7,CL-10,A,main.py
+EV09|d1dafb7,EV09,d1dafb7,CL-11,A,main.py
+EV10|0a425eb,EV10,0a425eb,FM1,A,arima forecasting.py; lstm forecasting.py
+EV10|0a425eb,EV10,0a425eb,FM2,NA,covid_simulations.csv
+EV10|0a425eb,EV10,0a425eb,FM3,NA,
+EV10|0a425eb,EV10,0a425eb,FM4,NA,
+EV10|0a425eb,EV10,0a425eb,CL-01,A,lstm forecasting.py
+EV10|0a425eb,EV10,0a425eb,CL-02,A,arima forecasting.py; lstm forecasting.py
+EV10|0a425eb,EV10,0a425eb,CL-03,P,lstm forecasting.py
+EV10|0a425eb,EV10,0a425eb,CL-04,A,arima forecasting.py; lstm forecasting.py
+EV10|0a425eb,EV10,0a425eb,CL-05,A,arima forecasting.py; lstm forecasting.py
+EV10|0a425eb,EV10,0a425eb,CL-06,A,arima forecasting.py; lstm forecasting.py
+EV10|0a425eb,EV10,0a425eb,CL-07,P,lstm forecasting.py
+EV10|0a425eb,EV10,0a425eb,CL-09,P,arima parameter test.py; arima forecasting.py
+EV10|0a425eb,EV10,0a425eb,CL-10,NA,
+EV10|0a425eb,EV10,0a425eb,CL-11,A,lstm forecasting.py
+EV11|0352b0d,EV11,0352b0d,FM1,A,code/mk_loader.py
+EV11|0352b0d,EV11,0352b0d,FM2,P,data/x_data_df/US/*.csv; code/mk_loader.py
+EV11|0352b0d,EV11,0352b0d,FM3,NA,code/mk_loader.py
+EV11|0352b0d,EV11,0352b0d,FM4,NA,data/x_data_df/US/*.csv
+EV11|0352b0d,EV11,0352b0d,CL-01,A,code/data_formatters/ts_dataset.py
+EV11|0352b0d,EV11,0352b0d,CL-02,P,code/mk_loader.py
+EV11|0352b0d,EV11,0352b0d,CL-03,A,code/Tester.py
+EV11|0352b0d,EV11,0352b0d,CL-04,A,code/mk_loader.py
+EV11|0352b0d,EV11,0352b0d,CL-05,A,code/main_Pipeline.py; code/mk_loader.py
+EV11|0352b0d,EV11,0352b0d,CL-06,A,code/data_formatters/ts_dataset.py
+EV11|0352b0d,EV11,0352b0d,CL-07,P,code/mk_loader.py; code/data_utils.py
+EV11|0352b0d,EV11,0352b0d,CL-09,U,code/main_Pipeline.py; code/run.sh; code/x_data_US/vars.json
+EV11|0352b0d,EV11,0352b0d,CL-10,NA,
+EV11|0352b0d,EV11,0352b0d,CL-11,P,code/mk_loader.py; code/data_formatters/ts_dataset.py; code/ReGraFT_model/regraft_model.py
+EV12|ac1f58e,EV12,ac1f58e,FM1,A,prophet_model.py
+EV12|ac1f58e,EV12,ac1f58e,FM2,P,data_preprocessing.py; README.md
+EV12|ac1f58e,EV12,ac1f58e,FM3,NA,app.py
+EV12|ac1f58e,EV12,ac1f58e,FM4,NA,data_preprocessing.py
+EV12|ac1f58e,EV12,ac1f58e,CL-01,A,prophet_model.py
+EV12|ac1f58e,EV12,ac1f58e,CL-02,P,prophet_model.py; app.py
+EV12|ac1f58e,EV12,ac1f58e,CL-03,P,prophet_model.py; app.py
+EV12|ac1f58e,EV12,ac1f58e,CL-04,A,app.py
+EV12|ac1f58e,EV12,ac1f58e,CL-05,A,prophet_model.py
+EV12|ac1f58e,EV12,ac1f58e,CL-06,A,prophet_model.py
+EV12|ac1f58e,EV12,ac1f58e,CL-07,A,advanced_features.py; prophet_model.py
+EV12|ac1f58e,EV12,ac1f58e,CL-09,A,prophet_model.py
+EV12|ac1f58e,EV12,ac1f58e,CL-10,NA,app.py
+EV12|ac1f58e,EV12,ac1f58e,CL-11,A,prophet_model.py
+EV13|4b005ec,EV13,4b005ec,FM1,A,util/DataPreprocess.py
+EV13|4b005ec,EV13,4b005ec,FM2,P,preprocess/PrepareCases.py; util/DataPreprocess.py
+EV13|4b005ec,EV13,4b005ec,FM3,NA,py_script/Train.py
+EV13|4b005ec,EV13,4b005ec,FM4,NA,preprocess/PrepareCases.py
+EV13|4b005ec,EV13,4b005ec,CL-01,A,util/DataPreprocess.py; util/ModelUtil.py; preprocess/ChangeFeaturePickleToNp.py
+EV13|4b005ec,EV13,4b005ec,CL-02,P,util/DataPreprocess.py
+EV13|4b005ec,EV13,4b005ec,CL-03,A,util/CalculateMetric.py
+EV13|4b005ec,EV13,4b005ec,CL-04,A,util/DataPreprocess.py
+EV13|4b005ec,EV13,4b005ec,CL-05,A,util/DataPreprocess.py; util/ModelUtil.py
+EV13|4b005ec,EV13,4b005ec,CL-06,A,util/ModelUtil.py
+EV13|4b005ec,EV13,4b005ec,CL-07,A,util/DataPreprocess.py; preprocess/GetCloudThreshold.py
+EV13|4b005ec,EV13,4b005ec,CL-09,U,py_script/Train.py; py_script/Evaluate.py; util/ModelUtil.py; util/ForFeatureEngineering.py
+EV13|4b005ec,EV13,4b005ec,CL-10,NA,
+EV13|4b005ec,EV13,4b005ec,CL-11,A,util/ModelUtil.py
+EV14|3740776,EV14,3740776,FM1,A,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,FM2,P,Datasets/*/*.xlsx (read by the Python models as train)
+EV14|3740776,EV14,3740776,FM3,NA,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,FM4,NA,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-01,A,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-02,P,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-03,A,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-04,A,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-05,A,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-06,P,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-07,P,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-09,P,Models/Deep_Learning_Models.py
+EV14|3740776,EV14,3740776,CL-10,NA,
+EV14|3740776,EV14,3740776,CL-11,A,Models/Deep_Learning_Models.py
+EV15|6d7ff165,EV15,6d7ff165,FM1,P,baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb (and all *_REVISION.ipynb)
+EV15|6d7ff165,EV15,6d7ff165,FM2,P,raw_data/outbreaks_disease_location.csv; raw_data/README.md
+EV15|6d7ff165,EV15,6d7ff165,FM3,P,baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb
+EV15|6d7ff165,EV15,6d7ff165,FM4,A,raw_data/outbreaks_disease_location.csv
+EV15|6d7ff165,EV15,6d7ff165,CL-01,A,baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/ARIMA_PIPELINE.py; baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb
+EV15|6d7ff165,EV15,6d7ff165,CL-02,P,baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/ARIMA_PIPELINE.py; baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb; baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/time_range_file.txt
+EV15|6d7ff165,EV15,6d7ff165,CL-03,P,baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/ARIMA_PIPELINE.py
+EV15|6d7ff165,EV15,6d7ff165,CL-04,P,raw_data/outbreaks_disease_location.csv; baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/ARIMA_PIPELINE.py; baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb
+EV15|6d7ff165,EV15,6d7ff165,CL-05,A,baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/ARIMA_PIPELINE.py; baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb
+EV15|6d7ff165,EV15,6d7ff165,CL-06,A,baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/ARIMA_PIPELINE.py; baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb
+EV15|6d7ff165,EV15,6d7ff165,CL-07,A,baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/ARIMA_PIPELINE.py; baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb
+EV15|6d7ff165,EV15,6d7ff165,CL-09,A,baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb
+EV15|6d7ff165,EV15,6d7ff165,CL-10,NA,
+EV15|6d7ff165,EV15,6d7ff165,CL-11,A,baselines/Revised Code for All Baselines/Statistical/ARIMA_All_dates/ARIMA_PIPELINE.py; baselines/Revised Code for All Baselines/RNN/AUTOLSTM_REVISION.ipynb
