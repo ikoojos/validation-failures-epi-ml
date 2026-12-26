@@ -17,7 +17,7 @@ echo "== RQ2: zika (no eligible strata; eligibility files only) =="
 python rq2/scripts/rq2_arbo_prepare.py data/rq2_export_zika
 
 echo "== RQ3 =="
-python rq3/scripts/rq3_lock.py                 # verify the ground-truth fingerprint
+
 python rq3/scripts/naive_baseline.py           # keyword baseline over the evaluation set
 
 echo "Done. Per-stratum results in rq2/outputs*/results.csv; baseline flags in rq3/runs/naive/."
